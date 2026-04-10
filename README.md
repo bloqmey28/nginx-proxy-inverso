@@ -1,4 +1,4 @@
-# Cyber Ops: Nginx Proxy Inverso & Load Balancer Cluster
+# APE: Nginx Proxy Inverso & Load Balancer Cluster
 
 Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñada para entornos tácticos de alto rendimiento con balanceo de carga y optimización de activos mediante caché.
 
@@ -11,7 +11,7 @@ Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñad
     - Caché de activos estáticos (imágenes, vídeos, CSS, JS) de **1 hora**.
     - Límite de espacio en disco de **1GB**.
 - **Infraestructura Dual**: Dos instancias de Apache sirviendo el mismo contenido sincronizado.
-- **Diseño Premium**: Web "Cyber Ops" integrada con Glassmorphism y visuales de alta calidad.
+- **Diseño Premium**: Web "APE" integrada con Glassmorphism y visuales de alta calidad.
 
 ## ⚙️ Especificaciones Técnicas
 
@@ -40,4 +40,4 @@ Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñad
 - `.gitignore`: Filtros de archivos tácticos.
 
 ---
-**Cyber Ops Squad: Infrastructure Managed. Ready for deployment.**
+**APE Network: Infrastructure Managed. Ready for deployment.**
