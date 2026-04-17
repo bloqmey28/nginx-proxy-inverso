@@ -4,7 +4,15 @@ Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñad
 
 ## 🖼️ Visual Preview
 
-![APE Dashboard](www/assets/screenshots/ape_preview.png)
+### Interface Dashboard
+![APE Dashboard](www/assets/screenshots/dashboard.png)
+
+### Auditoría de Balanceo (Verificación de Nodos)
+Para garantizar la transparencia, el sistema firma cada respuesta con la identidad del servidor que la procesó:
+
+| Nodo Apache 1 | Nodo Apache 2 |
+| :---: | :---: |
+| ![Node 1](www/assets/screenshots/audit_node_1.png) | ![Node 2](www/assets/screenshots/audit_node_2.png) |
 
 ## 🚀 Características del Sistema
 

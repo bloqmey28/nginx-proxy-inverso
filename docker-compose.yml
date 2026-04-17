@@ -27,7 +27,7 @@ services:
     networks:
       - cyber_net
     command: >
-      sh -c "echo 'Header set Server \"apache 1\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
+      sh -c "echo 'Header always set X-Backend-Server \"apache 1\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
 
   # Apache Node 2
   apache2:
@@ -38,7 +38,7 @@ services:
     networks:
       - cyber_net
     command: >
-      sh -c "echo 'Header set Server \"apache 2\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
+      sh -c "echo 'Header always set X-Backend-Server \"apache 2\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
 
 networks:
   cyber_net:
