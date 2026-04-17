@@ -2,6 +2,14 @@
 
 Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñada para entornos tácticos de alto rendimiento con balanceo de carga y optimización de activos mediante caché.
 
+## 🖼️ Visual Preview
+
+### Dashboard Local (APE Control)
+![APE Dashboard](www/assets/screenshots/web_preview.png)
+
+### Comprobación de Nodos y Feed
+![Operation Check](www/assets/screenshots/operation_check.png)
+
 ## 🚀 Características del Sistema
 
 - **Balanceador de Carga (Nginx)**: Distribuye el tráfico de forma equitativa entre dos nodos Apache.

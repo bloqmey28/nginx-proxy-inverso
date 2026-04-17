@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #1e40af;
+    --accent: #eff6ff;
+    --text-dark: #1e293b;
+    --text-main: #334155;
+    --text-light: #64748b;
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.3; /* Ultra-compact leading */
+    padding: 1rem;
+}
+
+.cv-container {
+    max-width: 850px;
+    height: 1100px; /* Force near A4 height if possible but allow content */
+    margin: 0 auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 280px 1fr; /* 2-column efficiency */
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* SIDEBAR STYLES */
+.sidebar {
+    background-color: #f1f5f9;
+    padding: 1.5rem;
+    border-right: 1px solid var(--border);
+}
+
+.profile-pic {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sidebar-section {
+    margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.2rem;
+}
+
+.contact-item {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.contact-item b {
+    display: block;
+    color: var(--text-dark);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.skill-list, .education-list {
+    list-style: none;
+}
+
+.skill-list li, .education-list li {
+    font-size: 0.8rem;
+    margin-bottom: 0.3rem;
+}
+
+/* MAIN CONTENT STYLES */
+.main-content {
+    padding: 2rem;
+}
+
+header {
+    margin-bottom: 1.2rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    line-height: 1;
+    margin-bottom: 0.2rem;
+}
+
+header .title {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: 1rem;
+    color: var(--text-dark);
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.summary {
+    font-size: 0.85rem;
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+.experience-item {
+    margin-bottom: 1rem;
+}
+
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+.exp-date {
+    color: var(--text-light);
+    font-size: 0.8rem;
+}
+
+.exp-company {
+    color: var(--primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+}
+
+.exp-desc {
+    font-size: 0.85rem;
+    list-style: square;
+    margin-left: 1rem;
+}
+
+.exp-desc li {
+    margin-bottom: 0.1rem;
+}
+
+.availability-tag {
+    margin-top: 1.5rem;
+    padding: 0.6rem;
+    background: var(--accent);
+    color: var(--primary);
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border: 1px dashed var(--primary);
+    border-radius: 4px;
+}
+
+@media print {
+    body { padding: 0; }
+    .cv-container { box-shadow: none; border: none; height: auto; }
+}
