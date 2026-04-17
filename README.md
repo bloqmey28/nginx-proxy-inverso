@@ -4,11 +4,7 @@ Arquitectura de alta disponibilidad desplegada mediante Docker Compose, diseñad
 
 ## 🖼️ Visual Preview
 
-### Dashboard Local (APE Control)
-![APE Dashboard](www/assets/screenshots/web_preview.png)
-
-### Comprobación de Nodos y Feed
-![Operation Check](www/assets/screenshots/operation_check.png)
+![APE Dashboard](www/assets/screenshots/ape_preview.png)
 
 ## 🚀 Características del Sistema
 
