@@ -1,4 +1,4 @@
-version: '3.8'
+name: ape_infrastructure
 
 services:
   # Load Balancer & Reverse Proxy
@@ -26,6 +26,8 @@ services:
       - ./www:/usr/local/apache2/htdocs:ro
     networks:
       - cyber_net
+    command: >
+      sh -c "echo 'Header set Server \"apache 1\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
 
   # Apache Node 2
   apache2:
@@ -35,6 +37,8 @@ services:
       - ./www:/usr/local/apache2/htdocs:ro
     networks:
       - cyber_net
+    command: >
+      sh -c "echo 'Header set Server \"apache 2\"' >> /usr/local/apache2/conf/httpd.conf && httpd-foreground"
 
 networks:
   cyber_net:
